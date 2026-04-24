@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "1/MNYOV8nr0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\janki\\Desktop\\sem-8-coursera-project\\UserApi\\UserApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\janki\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "C:\\Users\\janki\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
